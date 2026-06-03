@@ -1,0 +1,9 @@
+{
+  "gartner-research": {
+    "type": "http",
+    "url": "https://fsyhflostbduxprbtwjc.supabase.co/functions/v1/mcp-server",
+    "headers": {
+      "Authorization": "Bearer ${GARTNER_MCP_TOKEN}"
+    }
+  }
+}

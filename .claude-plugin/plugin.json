@@ -1,0 +1,8 @@
+{
+  "name": "gartner-research",
+  "description": "Manage Gartner research document metadata — list, search, create, update, and delete documents via the Gartner Research Document Manager MCP server.",
+  "author": {
+    "name": "John Santoro",
+    "email": "john.j.santoro@gmail.com"
+  }
+}
